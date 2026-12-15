@@ -1,60 +1,76 @@
 Privacy Policy for Safe Plates
-Last updated: July 19, 2026
+Last updated: December 14, 2026
 
-Overview
 
-Safe Plates ("we", "us", or "our") is a restaurant finder app designed to help people with food allergies locate nearby dining options. We are committed to protecting your privacy. This policy explains what information we collect, how we use it, and your rights.
+OVERVIEW
 
-⸻
+Safe Plates ("we", "us" or "our") is a restaurant finder app published by AGDevHouse that helps people with food allergies find nearby places to eat. This policy explains what information the app uses, who it is shared with, and the choices you have. We collect as little as possible: most of your data stays on your device.
 
-Information We Collect
+
+INFORMATION WE COLLECT
 
 Location
-Safe Plates requests access to your device location while the app is in use. Your location is used solely to find restaurants near you. We do not store your location on our servers. Location data is sent to Google Places API to perform nearby restaurant searches.
+With your permission, Safe Plates uses your device's location while the app is open to find restaurants near you. You can also search around an address you enter instead. We do not store your location on our servers. It is sent only to the map and search services listed under Third-Party Services so they can return nearby results.
 
-Sign In with Apple (Optional)
-If you choose to create an account, we use Sign In with Apple. Apple may share your name and email address with us depending on your preferences. This information is used only to identify your account and sync your saved restaurants across devices. We do not sell or share this information with third parties.
+Sign in with Apple (optional)
+If you create an account, we use Sign in with Apple. Depending on your choices, Apple may share your name and an email address (which can be a private relay address) with us. We use this only to identify your account and sync your saved restaurants across your devices.
 
-Saved Restaurants & Preferences
-Your allergen preferences, dietary preferences, and saved restaurants are stored locally on your device using Apple's standard storage mechanisms. If you sign in, favorites may be synced to your account.
+Saved Restaurants and Preferences
+Your allergen preferences, dietary filters, search radius, theme and saved restaurants are stored on your device. If you sign in, your saved restaurants are synced to your account.
 
-In-App Purchases
-Purchases are processed entirely by Apple. We do not collect or store your payment information.
+Subscriptions
+Safe Plates Premium is an auto-renewing subscription sold through the App Store. Apple processes all payments. We never see or store your payment details; we only receive confirmation of whether your subscription is active so we can unlock Premium features.
 
-⸻
 
-Information We Do Not Collect
+THIRD-PARTY SERVICES
 
-• We do not serve advertisements
-• We do not track you across other apps or websites
-• We do not sell your data to third parties
-• We do not collect analytics or behavioral data
-
-⸻
-
-Third-Party Services
+Apple Maps (MapKit)
+Used for: map display and standard searches.
+Receives: your location or entered address and search terms.
+Privacy policy: https://www.apple.com/legal/privacy/
 
 Google Places API
-Restaurant search queries, including your location and filter terms, are sent to Google's Places API to return nearby results. Google's privacy policy applies to this data: https://policies.google.com/privacy
+Used for: Premium searches, ratings and best-first sorting.
+Receives: your location or entered address and search terms.
+Privacy policy: https://policies.google.com/privacy
 
-Apple
-Sign In with Apple and in-app purchases are handled by Apple. Apple's privacy policy applies: https://www.apple.com/legal/privacy
+Apple (App Store, Sign in with Apple)
+Used for: subscriptions and optional sign-in.
+Receives: purchase status; name and email if you choose to share them.
+Privacy policy: https://www.apple.com/legal/privacy/
 
-⸻
+Leaving the App
+The Directions, Call, Website and Delivery buttons open Apple Maps, your phone, your web browser or a third-party delivery service. Once you leave Safe Plates, that app's or website's own privacy policy applies.
 
-Children's Privacy
 
-Safe Plates is not directed at children under 13 and we do not knowingly collect personal information from children.
+WHAT WE DON'T COLLECT
 
-⸻
+- We do not show ads.
+- We do not track you across other companies' apps or websites.
+- We do not sell or rent your data.
+- We do not collect analytics or usage tracking data.
+- We do not store your location history.
 
-Changes to This Policy
 
-We may update this privacy policy from time to time. Continued use of the app after changes constitutes acceptance of the updated policy.
+DATA RETENTION, DELETION AND YOUR RIGHTS
 
-⸻
+Data stored on your device stays there until you delete it or remove the app. If you have an account, we keep your account details and synced saved restaurants until you delete the account.
 
-Contact
+You can delete your account and its synced data at any time from Settings in the app, or by emailing us at the address below. You can also stop sharing your location at any time in iOS Settings > Privacy & Security > Location Services.
 
-If you have questions about this privacy policy, contact us at:
-alexgarlock@gmail.com
+Depending on where you live, you may have the right to access, correct or delete your personal information. To make a request, contact us and we will respond within 30 days.
+
+
+CHILDREN'S PRIVACY
+
+Safe Plates is not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child has given us information, contact us and we will delete it.
+
+
+CHANGES TO THIS POLICY
+
+We may update this policy from time to time. When we do, we will change the "Last updated" date at the top, and for significant changes we will let you know in the app.
+
+
+CONTACT
+
+Questions or requests about this policy: alexgarlock@gmail.com
